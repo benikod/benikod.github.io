@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#fcf8ee">
+  <meta name="description" content="Личный проект BENIKOD. Как из логотипа и его анимации появился мой первый сайт и чем его мобильная версия отличается от версии для компьютера.">
+  <title>Как я создал BENIKOD — личный проект</title>
+  <link rel="icon" type="image/svg+xml" href="images/bloom.svg">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <header class="case-header wrap">
+    <a class="back" href="index.html#portfolio">К портфолио</a>
+    <a href="index.html" aria-label="BENIKOD, на главную">
+      <img src="images/BENIKOD.svg" width="1600" height="326" alt="BENIKOD">
+    </a>
+  </header>
+
+  <main class="wrap">
+    <article>
+      <div class="case-title">
+        <p class="label">Личный проект</p>
+        <h1>Как я создал <span>BENIKOD</span></h1>
+        <p>У меня было два файла — логотип и его анимация. Вокруг них я собрал первый экран, на котором сразу видно, чем я занимаюсь и как со мной связаться.</p>
+      </div>
+
+      <!-- Стрелками на клавиатуре можно выбрать, какой снимок показать. -->
+      <div class="preview" role="radiogroup" aria-label="Сравнить первый экран сайта">
+        <input type="radio" name="screen" id="desktop" aria-controls="screens" checked>
+        <label for="desktop">
+          <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true">
+            <rect x="2" y="4" width="20" height="13" rx="2"/><path d="M12 17v4M7 21h10"/>
+          </svg>
+          Компьютер
+        </label>
+        <input type="radio" name="screen" id="mobile" aria-controls="screens">
+        <label for="mobile">
+          <svg width="19" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true">
+            <rect x="6" y="2" width="12" height="20" rx="2.5"/><path d="M11 18.5h2"/>
+          </svg>
+          Телефон
+        </label>
+        <div class="screens" id="screens" aria-live="polite">
+          <img class="monitor" src="images/preview-desktop.jpg" width="1440" height="792"
+               alt="На компьютере под логотипом видны заголовок «Упрощаю работу малого бизнеса» и список услуг. Справа на склоне холма растёт синий цветок.">
+          <img class="phone" src="images/preview-mobile.jpg" width="780" height="1688"
+               alt="На телефоне заголовок занимает две строки, кнопка остаётся в центре, а маленький синий цветок виден в правом нижнем углу.">
+        </div>
+        <p class="screen-note desktop-note">На компьютере цветок стоит справа от заголовка.</p>
+        <p class="screen-note mobile-note">На телефоне цветок опускается ниже кнопки.</p>
+      </div>
+
+      <div class="decisions section">
+        <section data-reveal>
+          <h2>Первые секунды</h2>
+          <p>Буквы собираются в логотип за 3,25 секунды. Пока они движутся, уже можно прочитать заголовок и нажать «Обсудить проект». Если на устройстве включено уменьшение движения, сразу появляется готовая надпись.</p>
+        </section>
+        <section data-reveal>
+          <h2>Цветок на телефоне</h2>
+          <p>Когда посетитель нажимает «Обсудить проект», на месте кнопки появляется более широкая панель. Я оставил между ней и цветком свободное место, чтобы даже на узком экране было легко выбрать Telegram или почту.</p>
+        </section>
+      </div>
+    </article>
+  </main>
+
+  <footer class="footer case-footer">
+    <div class="wrap">
+      <div class="columns">
+        <div data-reveal>
+          <p class="label"><img src="images/bloom.svg" alt="" width="32" height="32">Контакты</p>
+          <h2>Что хотите упростить?</h2>
+        </div>
+        <div class="contact-text">
+          <p>Выберите Telegram или почту. В готовое сообщение можно добавить пару слов о вашем бизнесе и задаче, которую нужно решить.</p>
+          <div class="contact-picker">
+            <button class="discuss" type="button" aria-controls="ways" aria-expanded="false" hidden>
+              Обсудить проект
+              <svg width="18" height="18" viewBox="0 0 18 18" fill="none" aria-hidden="true">
+                <path d="M3 15 15 3M4 3h11v11" stroke="currentColor" stroke-width="1.7"/>
+              </svg>
+            </button>
+            <div class="ways" id="ways" role="group" aria-label="Способы связи">
+              <a href="https://t.me/benikod26?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%21%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%BE%D0%B1%D1%81%D1%83%D0%B4%D0%B8%D1%82%D1%8C%20%D0%B7%D0%B0%D0%B4%D0%B0%D1%87%D1%83%20%D0%B4%D0%BB%D1%8F%20%D1%81%D0%B2%D0%BE%D0%B5%D0%B3%D0%BE%20%D0%B1%D0%B8%D0%B7%D0%BD%D0%B5%D1%81%D0%B0.%20%D0%9F%D0%BE%D0%B4%D1%81%D0%BA%D0%B0%D0%B6%D0%B8%D1%82%D0%B5%2C%20%D1%81%20%D1%87%D0%B5%D0%B3%D0%BE%20%D0%BD%D0%B0%D1%87%D0%B0%D1%82%D1%8C%20%D0%B8%20%D0%BA%D0%B0%D0%BA%20%D1%83%D0%B7%D0%BD%D0%B0%D1%82%D1%8C%20%D1%81%D1%82%D0%BE%D0%B8%D0%BC%D0%BE%D1%81%D1%82%D1%8C%3F" target="_blank" rel="noopener noreferrer">
+                <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M21 3 17 21 5 11 2 10Z M5 11 17 6 9 14v4l3-2"/>
+                </svg>
+                Telegram
+              </a>
+              <a href="mailto:aminkov2002@gmail.com?subject=%D0%9E%D0%B1%D1%81%D1%83%D0%B6%D0%B4%D0%B5%D0%BD%D0%B8%D0%B5%20%D0%BF%D1%80%D0%BE%D0%B5%D0%BA%D1%82%D0%B0&amp;body=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%21%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%BE%D0%B1%D1%81%D1%83%D0%B4%D0%B8%D1%82%D1%8C%20%D0%B7%D0%B0%D0%B4%D0%B0%D1%87%D1%83%20%D0%B4%D0%BB%D1%8F%20%D1%81%D0%B2%D0%BE%D0%B5%D0%B3%D0%BE%20%D0%B1%D0%B8%D0%B7%D0%BD%D0%B5%D1%81%D0%B0.%20%D0%9F%D0%BE%D0%B4%D1%81%D0%BA%D0%B0%D0%B6%D0%B8%D1%82%D0%B5%2C%20%D1%81%20%D1%87%D0%B5%D0%B3%D0%BE%20%D0%BD%D0%B0%D1%87%D0%B0%D1%82%D1%8C%20%D0%B8%20%D0%BA%D0%B0%D0%BA%20%D1%83%D0%B7%D0%BD%D0%B0%D1%82%D1%8C%20%D1%81%D1%82%D0%BE%D0%B8%D0%BC%D0%BE%D1%81%D1%82%D1%8C%3F">
+                <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+                  <rect x="2" y="4.5" width="20" height="15" rx="3"/><path d="m3 6 9 7 9-7"/>
+                </svg>
+                Почта
+              </a>
+              <button class="close" type="button" aria-label="Скрыть контакты" hidden>
+                <svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true">
+                  <path d="m3 3 10 10M13 3 3 13" fill="none" stroke="currentColor" stroke-width="1.7"/>
+                </svg>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="end">
+        <a class="back" href="index.html#portfolio">К портфолио</a>
+        <a href="index.html">На главную</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

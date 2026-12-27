@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 280" preserveAspectRatio="none">
+  <defs>
+    <linearGradient id="bkm-haze" x2="0" y2="1">
+      <stop stop-color="#efc79e" stop-opacity="0"/>
+      <stop offset="1" stop-color="#ecc89d" stop-opacity=".75"/>
+    </linearGradient>
+    <linearGradient id="bkm-far" x2=".6" y2=".8">
+      <stop stop-color="#9ba88a"/>
+      <stop offset="1" stop-color="#e0dec1"/>
+    </linearGradient>
+    <linearGradient id="bkm-near" x2=".3" y2="1">
+      <stop stop-color="#516b51"/>
+      <stop offset="1" stop-color="#173b33"/>
+    </linearGradient>
+    <filter id="bkm-sand" filterUnits="userSpaceOnUse" x="0" y="0" width="720" height="280">
+      <feTurbulence type="fractalNoise" baseFrequency=".52" numOctaves="3" stitchTiles="stitch"/>
+    </filter>
+  </defs>
+
+  <path d="M0 42H720V280H0Z" fill="url(#bkm-haze)"/>
+  <path d="M0 128C78 166 115 150 175 193S258 228 330 235Q416 245 514 189T720 110V280H0Z" fill="#d0d3b5"/>
+  <path d="M0 83Q46 102 90 149T205 205Q252 210 301 254L396 261Q442 225 517 212T625 166L720 108V280H0Z" fill="url(#bkm-far)"/>
+  <path d="M0 151Q48 170 88 198T212 246Q275 257 343 287H0ZM720 142C643 140 626 216 546 224S460 244 399 280H720Z" fill="#74896c"/>
+  <path d="M0 187C80 192 99 248 177 254Q257 265 268 280H0ZM720 197Q669 199 616 239Q599 248 546 257L473 280H720Z" fill="url(#bkm-near)"/>
+  <path d="M0 230L95 259L151 280H0ZM720 243L689 249L631 280H720Z" fill="#14362e"/>
+  <path d="M0 80Q95 108 192 208L359 247L528 189L720 80V280H0Z" filter="url(#bkm-sand)" opacity=".18" style="mix-blend-mode:multiply"/>
+</svg>

@@ -1,0 +1,227 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#fcf8ee">
+  <meta name="description" content="BENIKOD — разработка для малого бизнеса. Сайты, боты в MAX и автоматизация рабочих процессов. Обсудите задачу в Telegram или по почте.">
+  <title>BENIKOD — сайты, боты в MAX и автоматизация для малого бизнеса</title>
+  <link rel="icon" type="image/svg+xml" href="images/bloom.svg">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="script.js"></script>
+</head>
+<body id="top">
+  <a class="skip" href="#about">Перейти к содержанию</a>
+
+  <!-- Первый экран. Анимация уже есть внутри файла логотипа. -->
+  <header class="hero" id="home">
+    <img class="hills" src="images/hills.svg" alt="">
+    <img class="flower" src="images/flower.svg" alt="" width="160" height="254">
+    <div class="hero-content">
+      <picture class="wordmark">
+        <source media="(prefers-reduced-motion: reduce), print" srcset="images/BENIKOD.svg" width="1600" height="326">
+        <img src="images/BENIKOD-motion.svg" alt="BENIKOD" width="1920" height="920">
+      </picture>
+      <h1>Упрощаю работу <span>малого бизнеса</span></h1>
+      <p class="hero-services">Сайты, боты в MAX и автоматизация</p>
+
+      <!-- До загрузки JavaScript ссылки доступны напрямую. -->
+      <div class="contact-picker">
+        <button class="discuss" type="button" aria-controls="ways" aria-expanded="false" hidden>
+          Обсудить проект
+          <svg width="18" height="18" viewBox="0 0 18 18" fill="none" aria-hidden="true">
+            <path d="M3 15 15 3M4 3h11v11" stroke="currentColor" stroke-width="1.7"/>
+          </svg>
+        </button>
+        <div class="ways" id="ways" role="group" aria-label="Способы связи">
+          <a href="https://t.me/benikod26?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%21%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%BE%D0%B1%D1%81%D1%83%D0%B4%D0%B8%D1%82%D1%8C%20%D0%B7%D0%B0%D0%B4%D0%B0%D1%87%D1%83%20%D0%B4%D0%BB%D1%8F%20%D1%81%D0%B2%D0%BE%D0%B5%D0%B3%D0%BE%20%D0%B1%D0%B8%D0%B7%D0%BD%D0%B5%D1%81%D0%B0.%20%D0%9F%D0%BE%D0%B4%D1%81%D0%BA%D0%B0%D0%B6%D0%B8%D1%82%D0%B5%2C%20%D1%81%20%D1%87%D0%B5%D0%B3%D0%BE%20%D0%BD%D0%B0%D1%87%D0%B0%D1%82%D1%8C%20%D0%B8%20%D0%BA%D0%B0%D0%BA%20%D1%83%D0%B7%D0%BD%D0%B0%D1%82%D1%8C%20%D1%81%D1%82%D0%BE%D0%B8%D0%BC%D0%BE%D1%81%D1%82%D1%8C%3F" target="_blank" rel="noopener noreferrer">
+            <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" aria-hidden="true">
+              <path d="M21 3 17 21 5 11 2 10Z M5 11 17 6 9 14v4l3-2"/>
+            </svg>
+            Telegram
+          </a>
+          <a href="mailto:aminkov2002@gmail.com?subject=%D0%9E%D0%B1%D1%81%D1%83%D0%B6%D0%B4%D0%B5%D0%BD%D0%B8%D0%B5%20%D0%BF%D1%80%D0%BE%D0%B5%D0%BA%D1%82%D0%B0&amp;body=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%21%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%BE%D0%B1%D1%81%D1%83%D0%B4%D0%B8%D1%82%D1%8C%20%D0%B7%D0%B0%D0%B4%D0%B0%D1%87%D1%83%20%D0%B4%D0%BB%D1%8F%20%D1%81%D0%B2%D0%BE%D0%B5%D0%B3%D0%BE%20%D0%B1%D0%B8%D0%B7%D0%BD%D0%B5%D1%81%D0%B0.%20%D0%9F%D0%BE%D0%B4%D1%81%D0%BA%D0%B0%D0%B6%D0%B8%D1%82%D0%B5%2C%20%D1%81%20%D1%87%D0%B5%D0%B3%D0%BE%20%D0%BD%D0%B0%D1%87%D0%B0%D1%82%D1%8C%20%D0%B8%20%D0%BA%D0%B0%D0%BA%20%D1%83%D0%B7%D0%BD%D0%B0%D1%82%D1%8C%20%D1%81%D1%82%D0%BE%D0%B8%D0%BC%D0%BE%D1%81%D1%82%D1%8C%3F">
+            <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+              <rect x="2" y="4.5" width="20" height="15" rx="3"/><path d="m3 6 9 7 9-7"/>
+            </svg>
+            Почта
+          </a>
+          <button class="close" type="button" aria-label="Скрыть контакты" hidden>
+            <svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true">
+              <path d="m3 3 10 10M13 3 3 13" fill="none" stroke="currentColor" stroke-width="1.7"/>
+            </svg>
+          </button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Ссылки с # ведут к разделам на этой же странице. -->
+  <nav class="navigation" aria-label="Разделы сайта">
+    <a href="#about">Обо мне</a>
+    <a href="#services">Услуги</a>
+    <a class="nav-flower" href="#top" aria-label="В начало страницы">
+      <img src="images/bloom.svg" alt="" width="32" height="32">
+    </a>
+    <a href="#portfolio">Портфолио</a>
+    <a href="#contacts">Контакты</a>
+  </nav>
+
+  <main>
+    <section class="wrap section about" id="about" aria-labelledby="about-title">
+      <div data-reveal>
+        <p class="label">Обо мне</p>
+        <h2 id="about-title">Привет,<br> я BENIKOD</h2>
+      </div>
+      <img class="studio" data-reveal src="images/studio.webp" alt="" width="1536" height="1024" loading="lazy">
+      <div class="story" data-reveal>
+        <p>Я начинающий разработчик. Мне интересно, как с помощью кода освободить время для работы с клиентами.</p>
+        <p>Например, если вы каждый день отвечаете на одни и те же вопросы, можно собрать ответы на сайте или поручить их боту в MAX. Расскажите, что занимает у вас больше всего времени, и мы обсудим решение.</p>
+      </div>
+    </section>
+
+    <section class="services" id="services" aria-labelledby="services-title">
+      <div class="wrap section">
+        <div class="service-heading" data-reveal>
+          <div>
+            <p class="label">Услуги</p>
+            <h2 id="services-title">Сайты для бизнеса</h2>
+          </div>
+          <p class="intro">Помогу клиентам узнать о ваших услугах и связаться с вами. Выберите формат, чтобы посмотреть пример сайта.</p>
+        </div>
+
+        <!-- Это примеры оформления. Единственная выполненная работа находится в портфолио. -->
+        <div class="examples">
+          <details name="format" open>
+            <summary>Сайт-визитка</summary>
+            <p>Коротко о вас, услугах и способах связи. На сайте репетитора ученик сможет узнать стоимость урока и договориться о первом занятии.</p>
+          </details>
+          <figure class="sample" data-reveal>
+            <figcaption>Пример сайта репетитора</figcaption>
+            <div class="mockup lesson" role="img" aria-label="Голубая страница «Английский для жизни» с фотографией учебника и очков.">
+              <img src="images/english.webp" width="640" height="640" loading="lazy" alt="">
+              <div>
+                <small>Уроки онлайн</small>
+                <strong>Английский<br> для жизни</strong>
+                <span>Занятия один на один</span>
+              </div>
+            </div>
+          </figure>
+
+          <details name="format">
+            <summary>Портфолио</summary>
+            <p>Соберём ваши работы в одном месте. Например, посетитель сайта фотографа сможет посмотреть серии снимков, выбрать стиль и записаться на съёмку.</p>
+          </details>
+          <figure class="sample" data-reveal>
+            <figcaption>Пример портфолио фотографа</figcaption>
+            <div class="mockup landscape" role="img" aria-label="Обложка серии «Тишина гор». Заголовок расположен поверх фотографии озера на рассвете.">
+              <img src="images/lake.webp" width="1200" height="800" loading="lazy" alt="">
+              <div>
+                <small>Серия 01</small>
+                <strong>Тишина гор</strong>
+                <span>Пейзажная фотография</span>
+              </div>
+            </div>
+          </figure>
+
+          <details name="format">
+            <summary>Страница одной услуги</summary>
+            <p>Расскажем, что входит в услугу и как её заказать. Для мастер-класса покажем программу, дату, стоимость и добавим запись на занятие.</p>
+          </details>
+          <figure class="sample" data-reveal>
+            <figcaption>Пример для мастер-класса</figcaption>
+            <div class="mockup pottery" role="img" aria-label="Страница «Ручная лепка» в терракотовых тонах с фотографией керамики в форме арки.">
+              <img src="images/clay.webp" width="640" height="640" loading="lazy" alt="">
+              <div>
+                <small>Мастер-класс</small>
+                <strong>Ручная<br> <i>лепка</i></strong>
+                <span>Для начинающих</span>
+              </div>
+            </div>
+          </figure>
+        </div>
+
+        <div class="business-services">
+          <section data-reveal>
+            <h3>Боты в MAX</h3>
+            <p>Бот может ответить на частые вопросы о цене и графике работы, уточнить, какая услуга нужна, и передать вам заявку с контактами клиента.</p>
+          </section>
+          <section data-reveal>
+            <h3>Автоматизация</h3>
+            <p>Если вы вручную переносите заявки в таблицу, можно настроить автоматическую запись. Имя клиента, телефон и выбранная услуга попадут в одну строку.</p>
+          </section>
+        </div>
+
+        <div class="process">
+          <h3>Как мы будем работать</h3>
+          <ol role="list">
+            <li data-reveal>
+              <h4>Обсудим задачу</h4>
+              <p>Расскажите, как вы работаете сейчас и что хочется упростить. Я уточню, какие шаги отнимают больше всего времени.</p>
+            </li>
+            <li data-reveal>
+              <h4>Согласуем план</h4>
+              <p>Обсудим, что нужно сделать в первую очередь и сколько это будет стоить. После согласования я соберу первую версию и покажу, как она работает.</p>
+            </li>
+            <li data-reveal>
+              <h4>Проверим результат</h4>
+              <p>Пройдём весь путь на примере вашей задачи. Например, отправим пробную заявку и проверим, что она дошла до вас.</p>
+            </li>
+          </ol>
+          <a class="text-link start-project" href="#contacts">Обсудить проект</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="wrap section" id="portfolio" aria-labelledby="portfolio-title">
+      <h2 id="portfolio-title" data-reveal>Портфолио</h2>
+      <!-- Одна ссылка охватывает и картинку, и описание работы. -->
+      <a class="work" href="project.html">
+        <div class="devices" data-reveal aria-hidden="true">
+          <img class="monitor" src="images/preview-desktop.jpg" alt="" width="1440" height="792" loading="lazy">
+          <img class="phone" src="images/preview-mobile.jpg" alt="" width="780" height="1688" loading="lazy">
+        </div>
+        <div class="work-info" data-reveal>
+          <p class="label">Личный проект</p>
+          <h3>BENIKOD</h3>
+          <p>Как я собрал первый экран вокруг анимированного логотипа и нашёл место синему цветку даже на маленьком экране.</p>
+          <span class="text-link">Посмотреть проект</span>
+        </div>
+      </a>
+    </section>
+  </main>
+
+  <footer class="footer" id="contacts">
+    <div class="wrap">
+      <div class="columns">
+        <div data-reveal>
+          <p class="label"><img src="images/bloom.svg" alt="" width="32" height="32">Контакты</p>
+          <h2>Обсудим<br> вашу задачу?</h2>
+        </div>
+        <div class="contact-text">
+          <p>Первое сообщение уже готово. Можете отправить его сразу или добавить детали проекта.</p>
+          <a href="https://t.me/benikod26?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%21%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%BE%D0%B1%D1%81%D1%83%D0%B4%D0%B8%D1%82%D1%8C%20%D0%B7%D0%B0%D0%B4%D0%B0%D1%87%D1%83%20%D0%B4%D0%BB%D1%8F%20%D1%81%D0%B2%D0%BE%D0%B5%D0%B3%D0%BE%20%D0%B1%D0%B8%D0%B7%D0%BD%D0%B5%D1%81%D0%B0.%20%D0%9F%D0%BE%D0%B4%D1%81%D0%BA%D0%B0%D0%B6%D0%B8%D1%82%D0%B5%2C%20%D1%81%20%D1%87%D0%B5%D0%B3%D0%BE%20%D0%BD%D0%B0%D1%87%D0%B0%D1%82%D1%8C%20%D0%B8%20%D0%BA%D0%B0%D0%BA%20%D1%83%D0%B7%D0%BD%D0%B0%D1%82%D1%8C%20%D1%81%D1%82%D0%BE%D0%B8%D0%BC%D0%BE%D1%81%D1%82%D1%8C%3F" target="_blank" rel="noopener noreferrer">
+            <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" aria-hidden="true">
+              <path d="M21 3 17 21 5 11 2 10Z M5 11 17 6 9 14v4l3-2"/>
+            </svg>
+            <span><strong>Telegram</strong> @benikod26</span>
+          </a>
+          <a href="mailto:aminkov2002@gmail.com?subject=%D0%9E%D0%B1%D1%81%D1%83%D0%B6%D0%B4%D0%B5%D0%BD%D0%B8%D0%B5%20%D0%BF%D1%80%D0%BE%D0%B5%D0%BA%D1%82%D0%B0&amp;body=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%21%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%BE%D0%B1%D1%81%D1%83%D0%B4%D0%B8%D1%82%D1%8C%20%D0%B7%D0%B0%D0%B4%D0%B0%D1%87%D1%83%20%D0%B4%D0%BB%D1%8F%20%D1%81%D0%B2%D0%BE%D0%B5%D0%B3%D0%BE%20%D0%B1%D0%B8%D0%B7%D0%BD%D0%B5%D1%81%D0%B0.%20%D0%9F%D0%BE%D0%B4%D1%81%D0%BA%D0%B0%D0%B6%D0%B8%D1%82%D0%B5%2C%20%D1%81%20%D1%87%D0%B5%D0%B3%D0%BE%20%D0%BD%D0%B0%D1%87%D0%B0%D1%82%D1%8C%20%D0%B8%20%D0%BA%D0%B0%D0%BA%20%D1%83%D0%B7%D0%BD%D0%B0%D1%82%D1%8C%20%D1%81%D1%82%D0%BE%D0%B8%D0%BC%D0%BE%D1%81%D1%82%D1%8C%3F">
+            <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+              <rect x="2" y="4.5" width="20" height="15" rx="3"/><path d="m3 6 9 7 9-7"/>
+            </svg>
+            <span><strong>Почта</strong> aminkov2002@gmail.com</span>
+          </a>
+          <details class="draft">
+            <summary>Посмотреть текст сообщения</summary>
+            <p>Здравствуйте! Хочу обсудить задачу для своего бизнеса. Подскажите, с чего начать и как узнать стоимость?</p>
+            <button type="button" hidden>Скопировать текст</button>
+            <span role="status"></span>
+          </details>
+        </div>
+      </div>
+      <div class="end"><span>© BENIKOD</span><a href="#top">Наверх</a></div>
+    </div>
+  </footer>
+</body>
+</html>
